@@ -11,6 +11,7 @@ Updated: 29 November 2026
 - Problems solved: 3
 - Skill test: Python (Basic) - Passed
 - Certificate: Earned
+- Certificate URL: https://www.hackerrank.com/certificates/2e2a49cc65a8
 
 ## LeetCode
 
