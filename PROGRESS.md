@@ -9,8 +9,8 @@ Updated: 29 November 2026
 - Profile URL: https://www.hackerrank.com/profile/lavanyakh120
 - Problems: Say Hello, Python If-Else, Arithmetic Operators
 - Problems solved: 3
-- Skill test: Python (Basic) - Not Taken
-- Certificate: Pending
+- Skill test: Python (Basic) - Passed
+- Certificate: Earned
 
 ## LeetCode
 
